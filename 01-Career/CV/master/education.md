@@ -1,0 +1,2 @@
+Management of Information Systems
+Eastern University
