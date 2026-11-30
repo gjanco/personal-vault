@@ -1,1 +1,2 @@
-# personal-vault
+# Gregory Janco
+Personal Obsidian Vault
