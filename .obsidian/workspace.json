@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
+                "file": "03-Areas/README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "10-nuix"
+              "title": "README"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
+                "file": "03-Areas/README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -199,8 +199,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c8f0f34d0388c239",
+  "active": "b63a6b5286fa6df9",
   "lastOpenFiles": [
+    "README.md",
+    "03-Areas/README.md",
+    "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
     "98-Archive",
     "03-Areas/05-Spirit",
     "03-Areas/04-Mind",
@@ -214,15 +217,12 @@
     "03-Areas/01-Career-And-Tech/CV/master/experience/30-ajilon.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/20-ciber.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/00-mezmo.md",
-    "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/40-intellimark.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/70-de-supernet.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/60-de-communication.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/50-big-pixel.md",
     "03-Areas/01-Career-And-Tech/CV/master/education.md",
-    "README.md",
     "03-Areas/01-Career-And-Tech/CV/master/projects.md",
-    "03-Areas/01-Career-And-Tech/CV/master/skills.md",
-    "03-Areas/01-Career-And-Tech/CV/master/experience"
+    "03-Areas/01-Career-And-Tech/CV/master/skills.md"
   ]
 }
