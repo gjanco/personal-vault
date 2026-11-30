@@ -1,7 +1,7 @@
 ---
 company: Ciber
 role: Senior Consultant
-start_date: 2003-04
+start_date: 2003-05
 end_date: 2006-04
 location: Pittsburgh, Pa
 tags:

@@ -1,7 +1,7 @@
 ---
 company: Ajilon
 role: Senior Web Developer
-start_date: 2002-04
+start_date: 2002-09
 end_date: 2003-04
 location: Mechanicsburg, Pa
 tags:

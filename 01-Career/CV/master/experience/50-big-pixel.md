@@ -1,8 +1,8 @@
 ---
 company: Big Pixel Productions
 role: Web Developer
-start_date: 2001-04
-end_date: 2000-03
+start_date: 2000-07
+end_date: 2001-09
 location: Remote
 tags:
   - ClassicASP

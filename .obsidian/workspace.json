@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01-Career/CV/master/experience/70-de-supernet.md",
+                "file": "01-Career/CV/master/experience/10-nuix.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "70-de-supernet"
+              "title": "10-nuix"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "01-Career/CV/master/experience/70-de-supernet.md",
+                "file": "01-Career/CV/master/experience/10-nuix.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -185,7 +185,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 280.1796875
+    "width": 280.1796875,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -201,14 +202,14 @@
   },
   "active": "b63a6b5286fa6df9",
   "lastOpenFiles": [
-    "01-Career/CV/master/education.md",
-    "01-Career/CV/master/experience/70-de-supernet.md",
-    "01-Career/CV/master/experience/60-de-communication.md",
     "01-Career/CV/master/experience/20-ciber.md",
-    "01-Career/CV/master/experience/40-intellimark.md",
-    "01-Career/CV/master/experience/50-big-pixel.md",
     "01-Career/CV/master/experience/10-nuix.md",
     "01-Career/CV/master/experience/30-ajilon.md",
+    "01-Career/CV/master/experience/40-intellimark.md",
+    "01-Career/CV/master/experience/50-big-pixel.md",
+    "01-Career/CV/master/experience/60-de-communication.md",
+    "01-Career/CV/master/experience/70-de-supernet.md",
+    "01-Career/CV/master/education.md",
     "01-Career/CV/master/experience/00-mezmo.md",
     "README.md",
     "01-Career/CV/master/projects.md",

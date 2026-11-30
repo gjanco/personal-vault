@@ -1,12 +1,12 @@
 ---
 company: D&E Communications
 role: Web Developer
-start_date: 1999-04
-end_date: 2000-03
-location: Ephrata, Pa
+start_date: 1999-05
+end_date: 2000-06
+location: Remote
 tags:
   - PHP
   - HTML
 ---
 ## Summary and Scope
-Managed company websites, especially the marketing aspect of externally facing sites using HTML and PHP.
+Partnered with Marketing to design and launch the customer-facing company website, creating a centralized self-service resource that improved customer access to product information and support answers.

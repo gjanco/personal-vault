@@ -1,8 +1,8 @@
 ---
 company: Intellimark
 role: Senior Web Developer
-start_date: 2001-04
-end_date: 2002-03
+start_date: 2001-10
+end_date: 2002-08
 location: Mechanicsburg, Pa
 tags:
   - SQL
