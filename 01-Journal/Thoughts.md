@@ -1,0 +1,1 @@
+I am reserved and unsure of sharing my thoughts like my dad, but have my mom's passion.  That dicotamy holds tension in me that often rises as anxiety.
