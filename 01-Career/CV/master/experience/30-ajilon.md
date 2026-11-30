@@ -9,4 +9,4 @@ tags:
   - Oracle
 ---
 ## Summary and Scope
-Worked with Deloitte Consulting on a large Department of Public Welfare IT system using mostly ASP and Oracle.
+I work primarily on development of a large internal web application for the Department of Public Welfare. For this project, I write and modify a variety of ASP code, COM+ applications and PL/SQL packages. I also function as the primary maintenance developer for the application.

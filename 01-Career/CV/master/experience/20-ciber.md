@@ -7,4 +7,10 @@ location: Pittsburgh, Pa
 tags:
 ---
 ## Summary and Scope
-Development and maintenance of several top level websites for GlaxoSmithKline (GSK).  This included maintaining a multisite survey system giving GSK the ability to aggregate customer data for marketing research.
+I was recruited to program many C# [ASP.NET](http://asp.net/) sites for customers of CIBER. I programmed a majority of sites for CIBER Pittsburgh’s main customer: GSK. I played a key role in developing an enterprise level multi-tiered marketing campaign manager. I developed a custom CMS package for several clients ported both to MS-SQL and Oracle. I developed HTML emails and email blasts using several different HTML E-marketing systems.
+
+### Projects
+
+#### BrainCake
+- Issue: Girls Math and Science Partnership of Pittsburgh wanted to create a website where teenage girls could log in and interact with other teenage girls to promote math and science.
+- Solution: Working with Marc advertising and a team at CIBER, I lead development in creating a system that would allow girls to register and log into the site; the could then participate in moderated chats with women in math and science related fields, threaded discussion with other girls from questions posed by GM&S, take quizzes to enter for scholarships, and much more. In addition, GM&S can change content at any time through a custom CMS package I wrote. This site now has over 2000 register users – and has proved to be very successful.

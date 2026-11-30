@@ -10,3 +10,5 @@ tags:
 ---
 ## Summary and Scope
 Partnered with Marketing to design and launch the customer-facing company website, creating a centralized self-service resource that improved customer access to product information and support answers.
+
+Lead many other complex projects for the marketing and HR departments, including streaming video, PDF creation, and a database driven websites.

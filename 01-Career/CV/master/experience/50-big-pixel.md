@@ -9,7 +9,17 @@ tags:
   - ColdFusion
   - PHP
   - SQL
+  - XSL
 ---
 ## Summary and Scope
-Built custom web solutions for clients in the Boston area.  Some clients include:
-- Fidelity Bank
+Built custom web solutions for high profile clients in the Boston area.  Some clients include:
+- General Mills
+- Fidelity Investments
+- Pohly & Partners
+- State Street Bank
+
+### Projects
+
+#### Financial Calculator
+- Issue: Fidelity Investments was in need of a specialized web-based amortization calculator for a division of their company.
+- Solution: I developed a Java applet that took a variety of data, and would calculate certain data, and dynamically create a bar graph of that data. The applet was programmed using java AWT, because of the unavailability to the client of the JAVAX GUI packages. It included complex math, and much form/user interaction.
