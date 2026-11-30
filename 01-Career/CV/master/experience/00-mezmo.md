@@ -1,6 +1,6 @@
 ---
 company: Mezmo
-role: Engineering Manager
+role: Engineering Manager III
 start_date: 2021-10
 end_date:
 location: Remote
