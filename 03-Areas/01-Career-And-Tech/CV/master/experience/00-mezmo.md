@@ -14,11 +14,11 @@ tags: [k8s, node, rust, kafka, distributed-systems]
 #### Project 1: Migration to Mintlify
 - **Track Tags:** `budget, documentation, IT`
 - **1. Scope & Baseline:**
-  - **Problem:** 
-  - **Business Stakes:** *Why did it matter to the business?*
-  - **Scale:** *What was the traffic, data volume, team size, budget, or number of dependent teams?*
+  - **Problem:** We had an antiquated documentation system (developerhub) that was hard to coordinate on. It used to tell system to coordinate rather than using GitHub.  Our main driver was what it rendered us with a bad AIO score. 
+  - **Business Stakes:** It was critical of business because we needed to be found by AI engines and other AI agents.
+  - **Scale:** It was used by the entirety of the company. But especially by engineering and product.
 - **2. My Specific Ownership:**
-  - **My Role:** *What did I personally do (architected, coded, led RFC, managed roadmap)?*
+  - **My Role:** I love the effort to explore validate and price solutions to replace developerhub.  I coordinated with marketing product and several other departments to evaluate and several other systems.
   - **Team & Stakeholders:** *Who else was involved (engineers, PMs, external teams)?*
   - **Trade-offs & Decisions:** *What key technical or product decisions/cuts did I make?*
 - **3. Friction & Execution:**
