@@ -70,7 +70,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:ASP-NET",
+                "query": "tag:#product",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -94,7 +94,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -216,15 +217,15 @@
   },
   "active": "0ca2d79a7c458a31",
   "lastOpenFiles": [
-    "99-Meta/templates/Job or Project Template.md",
+    "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
+    "03-Areas/01-Career-And-Tech/CV/master/experience/20-ciber.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/00-mezmo.md",
+    "99-Meta/templates/Job or Project Template.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/70-de-supernet.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/60-de-communication.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/50-big-pixel.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/40-intellimark.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/30-ajilon.md",
-    "03-Areas/01-Career-And-Tech/CV/master/experience/20-ciber.md",
-    "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
     "99-Meta/templates",
     "00-Inbox/Shannon Notes.md",
     "03-Areas/03-Faith-And-Personal/Embracing the journey.md",

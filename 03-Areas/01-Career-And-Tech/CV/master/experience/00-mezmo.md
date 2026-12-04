@@ -13,7 +13,9 @@ tags:
   - distributed-systems
 ---
 ### Summary & Scope
-Led a team of 8 engineers on a variety of projects and 
+- Led a team of 8 diverse engineers, with 90%+ retention, through multiple high-impact projects.  Regularly coached and mentored to support career growth and engagement.
+- Responsible for talent acquisition, with a retention rate of over 90%.
+- Collaborated with product, design, solutions engineering, and others to deliver highly scalable  observability pipeline, log analysis, and AI solutions for our customers.
 
 ### Raw Stories & Project Log (Do Not Export)
 
@@ -38,3 +40,13 @@ Led a team of 8 engineers on a variety of projects and
 - **5. Role-Track Framing (Notes for AI):**
   - **Track A Pitch (e.g., EM):** Coordination and leadership when no one else would step up to do so.
   - **Track B Pitch (e.g., Staff IC):** Understanding the github and openAPI setup.
+
+#### Micro-Log:
+- #product Taking the ADRs that have been generated for various projects and creating Gemini Notebooks to build a better understanding for myself and the field.
+- #marketing Built three 31 days demo videos: [Lambda](https://lnkd.in/p/gKjSuQZh), [AWS Perms](https://www.linkedin.com/posts/mezmo_31daysofaura-opensourcesre-agenticsre-activity-7500337069034991616-ocmW?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAvrT4BLIlEyZaKSX2j46C23Qy59MkTu8s), [Windows](https://www.linkedin.com/posts/mezmo_31daysofaura-agenticsre-aurafarming-activity-7497422928368529408-xTzA?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAvrT4BLIlEyZaKSX2j46C23Qy59MkTu8s)
+- #qa Continually testing Aura and finding bugs before users.
+- #security Set up github topics so that our security scanning tool would have all the right repos.
+- #marketing Helped with several conferences in 2025
+- #product Conducted training sessions for product team to uplevel them on the product.
+- #product I sought to understand product team's demo; I worked to get it into DEV to help support them better; I made positive changes to it.  I brought back cautions to engineering and use therein
+- 

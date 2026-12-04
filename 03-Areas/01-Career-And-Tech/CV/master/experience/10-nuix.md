@@ -35,3 +35,15 @@ As a consultant for FTI, much of my work has been to create solutions for FTI’
 #### Web Based Content Management System
 - Issue: Client needed a solution for managing website content.
 - Solution: Using a third party java based HTML editor, I built a three-tiered content management system for organizing, editing and archiving content. This system was created using C#.NET and MS-SQL and was later ported to an Oracle version.
+
+
+
+---
+DRAFT: PLEASE DO NOT USE IN AI EVALUATION BELOW HERE
+- Explain the ingestion aws work
+- Talk about removing msmq from rpf
+- I built something in golang that had to do with uploading files to S3
+    - Might have been an aspera replacement
+- Lots of work on Import: [https://ringtail.ca.nuix.com/RingtailHelp/en/RMC/Project_Source_Files/Case_Admin/Manage_Documents/Imports/IMPEX_Import_flat_files.htm](https://ringtail.ca.nuix.com/RingtailHelp/en/RMC/Project_Source_Files/Case_Admin/Manage_Documents/Imports/IMPEX_Import_flat_files.htm)
+- Productions
+- Variable builder
