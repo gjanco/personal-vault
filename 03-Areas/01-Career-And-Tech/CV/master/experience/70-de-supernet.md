@@ -1,5 +1,6 @@
 ---
 company: D&E SuperNet
+company_context: Local ISP
 role: Technical Support
 start_date: 1997-06
 end_date: 1999-05

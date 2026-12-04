@@ -1,5 +1,6 @@
 ---
 company: Intellimark
+company_context: Regional IT Training and testing
 role: Senior Web Developer
 start_date: 2001-10
 end_date: 2002-08

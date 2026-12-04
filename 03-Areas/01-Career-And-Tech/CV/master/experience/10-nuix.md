@@ -17,6 +17,7 @@ start_date: 2006-04
 end_date: 2021-10
 location: Pittsburgh, Pa
 tags:
+company_context: An eDiscovery and legal review tool built to speed up document review with AI-assisted workflows and pre-built models.  $175 annual revenue. 400 employees
 ---
 
 ## Engineering Manager II (April 2014 - Oct 2021)
@@ -34,6 +35,3 @@ As a consultant for FTI, much of my work has been to create solutions for FTI’
 #### Web Based Content Management System
 - Issue: Client needed a solution for managing website content.
 - Solution: Using a third party java based HTML editor, I built a three-tiered content management system for organizing, editing and archiving content. This system was created using C#.NET and MS-SQL and was later ported to an Oracle version.
-#### Contact Manager
-- Issue: Client was in need of a centralized contact management solution. A place where customer addresses could be collaborated. Another need is that current and future projects need to access a centralized database.
-- Solution: One facet of this issue was that of collaboration. So I created a public folder in exchange where users could place their customer contacts. Then I created a VB.net based application to synchronize these contacts with a SQL-server database. For the programs needing access to these contacts I created a .net web service to be consumed by applications to obtain individual, and groups of contacts.

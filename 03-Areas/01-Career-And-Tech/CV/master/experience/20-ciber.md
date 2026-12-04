@@ -1,5 +1,6 @@
 ---
 company: Ciber
+company_context: Custom solutions and consulting
 role: Senior Consultant
 start_date: 2003-05
 end_date: 2006-04

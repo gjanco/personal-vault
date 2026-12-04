@@ -1,5 +1,6 @@
 ---
 company: D&E Communications
+company_context: Local Phone Company
 role: Web Developer
 start_date: 1999-05
 end_date: 2000-06
