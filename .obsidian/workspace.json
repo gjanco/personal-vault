@@ -70,7 +70,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#product",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -94,8 +94,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -215,7 +214,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0ca2d79a7c458a31",
+  "active": "c8f0f34d0388c239",
   "lastOpenFiles": [
     "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/20-ciber.md",
