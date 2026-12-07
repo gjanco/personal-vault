@@ -49,4 +49,5 @@ tags:
 - #marketing Helped with several conferences in 2025
 - #product Conducted training sessions for product team to uplevel them on the product.
 - #product I sought to understand product team's demo; I worked to get it into DEV to help support them better; I made positive changes to it.  I brought back cautions to engineering and use therein
-- 
+- #engineering I updated https://github.com/logdna/logdna-s3 to be able to support our new ingestion method (pipeline)
+- #engineering I added auto-resolve to alerts in our TF provider: https://github.com/logdna/terraform-provider-logdna/issues/67
