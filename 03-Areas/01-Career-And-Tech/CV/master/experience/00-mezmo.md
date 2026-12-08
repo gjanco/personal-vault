@@ -75,3 +75,4 @@ tags:
 - #product I sought to understand product team's demo; I worked to get it into DEV to help support them better; I made positive changes to it.  I brought back cautions to engineering and use therein
 - #engineering I updated https://github.com/logdna/logdna-s3 to be able to support our new ingestion method (pipeline)
 - #engineering I added auto-resolve to alerts in our TF provider: https://github.com/logdna/terraform-provider-logdna/issues/67
+- #engineering I automated 
