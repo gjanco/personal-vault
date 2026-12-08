@@ -48,6 +48,10 @@ tags:
 - **Result:** This resulted in an onboarding trial used these demo logs with Profiler citing a demo that took Kubernetes logs from 1.16 MB to 253.77 KB, a 78% reduction.  This repeatable display of log volume reduction made for a successful conference season.
 
 
+#### Process Improvement Examples
+- Situation: Our design team’s updates made it difficult to distinguish what was settled from what was still changing. Task: I needed to make design handoffs clearer and reduce friction with my team. Action: I worked with the design team to establish a Jira process for sharing static, incremental updates. Result: This significantly reduced friction between my team and design.
+- Situation: Some completed work was not making it all the way to customers. Task: I wanted to ensure features were fully delivered, not left waiting on final steps. Action: I reintroduced a process with Product to drive completion of items such as documentation and feature-flag removal. Result: This helped prevent features from being left unreleased.
+
 #### Micro-Log:
 - #product Taking the ADRs that have been generated for various projects and creating Gemini Notebooks to build a better understanding for myself and the field.
 - #marketing Built three 31 days demo videos: [Lambda](https://lnkd.in/p/gKjSuQZh), [AWS Perms](https://www.linkedin.com/posts/mezmo_31daysofaura-opensourcesre-agenticsre-activity-7500337069034991616-ocmW?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAvrT4BLIlEyZaKSX2j46C23Qy59MkTu8s), [Windows](https://www.linkedin.com/posts/mezmo_31daysofaura-agenticsre-aurafarming-activity-7497422928368529408-xTzA?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAvrT4BLIlEyZaKSX2j46C23Qy59MkTu8s)
