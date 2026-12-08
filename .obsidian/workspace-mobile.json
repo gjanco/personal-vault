@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-Inbox/Shannon Notes.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Shannon Notes"
+              "title": "README"
             }
           }
         ]
@@ -164,7 +164,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -176,9 +175,12 @@
   },
   "active": "f5625ea9103371b5",
   "lastOpenFiles": [
+    "03-Areas/01-Career-And-Tech/Tools and Tips.md",
+    "00-Inbox/Shannon Notes.md",
+    "99-Meta/templates/Job or Project Template.md",
+    "99-Meta/templates",
     "03-Areas/03-Faith-And-Personal/Embracing the journey.md",
     "03-Areas/README.md",
-    "00-Inbox/Shannon Notes.md",
     "01-Journal/Counseling.md",
     "README.md",
     "01-Journal/Thoughts.md",
@@ -200,7 +202,6 @@
     "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience",
     "03-Areas/01-Career-And-Tech/CV/master/education.md",
-    "03-Areas/01-Career-And-Tech/CV/master",
     "01-Career/CV/master/experience/nuix.md",
     "01-Career/CV/master/experience/mezmo.md"
   ]
