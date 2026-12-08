@@ -19,7 +19,7 @@ tags:
 
 ### Raw Stories & Project Log (Do Not Export)
 
-#### Project 1: Migration to Mintlify
+#### Project: Migration to Mintlify
 - **Track Tags:** `budget, documentation, IT`
 - **1. Scope & Baseline:**
   - **Problem:** We had an antiquated documentation system (developerhub) that was hard to coordinate on. It used to tell system to coordinate rather than using GitHub.  Our main driver was what it rendered us with a bad AIO score. 
@@ -41,6 +41,11 @@ tags:
   - **Track A Pitch (e.g., EM):** Coordination and leadership when no one else would step up to do so.
   - **Track B Pitch (e.g., Staff IC):** Understanding the github and openAPI setup.
 
+#### Project: Data Profiler
+- **Situation:** Set the scene and give the necessary details of your example. Describe the context, team, or baseline problem (e.g., _"Our legacy monolith was dropping 5% of events during peak traffic"_).
+- **Task:** Explain what your specific responsibility or goal was in that situation (e.g., _"I was tasked with leading a 4-engineer team to migrate the pipeline without disrupting downstream reporting"_).
+- **Action:** Describe the exact steps **you** took to address the problem. Focus on your individual contributions ("I" rather than "we"), key decisions, trade-offs, and tools used.
+- **Result:** Share the quantifiable and qualitative outcomes of your actions. Highlight metrics, business impact, and what you learned (e.g., _"Cut p99 latency by 42% and saved $180k/year in compute costs"_).
 #### Micro-Log:
 - #product Taking the ADRs that have been generated for various projects and creating Gemini Notebooks to build a better understanding for myself and the field.
 - #marketing Built three 31 days demo videos: [Lambda](https://lnkd.in/p/gKjSuQZh), [AWS Perms](https://www.linkedin.com/posts/mezmo_31daysofaura-opensourcesre-agenticsre-activity-7500337069034991616-ocmW?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAvrT4BLIlEyZaKSX2j46C23Qy59MkTu8s), [Windows](https://www.linkedin.com/posts/mezmo_31daysofaura-agenticsre-aurafarming-activity-7497422928368529408-xTzA?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAvrT4BLIlEyZaKSX2j46C23Qy59MkTu8s)
