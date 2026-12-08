@@ -38,15 +38,28 @@ tags:
   - **Qualitative Wins:** We now have a "gitflow" based documentation system that is also easily used by non-engineers.
   - **Proof / Source:** Github activity tracking
 - **5. Role-Track Framing (Notes for AI):**
-  - **Track A Pitch (e.g., EM):** Coordination and leadership when no one else would step up to do so.
-  - **Track B Pitch (e.g., Staff IC):** Understanding the github and openAPI setup.
+  - **Management Take:** Coordination and leadership when no one else would step up to do so.
+  - **Engineering Take:** Understanding the github and openAPI setup.
 
 #### Project: Data Profiler
 - **Situation:** I was handed the data profiler project just before our conference season and found that while it worked correctly, it did not respond to realistic customer data in an understandable way.  It was meant to give users a tool to evaluate their logs and give them patterns in which they could then reduce that volume by introducing processors that would reduce this volume.  In a test of 5 different types of customer data, it only showed 2 of them well.
 - **Task:** My responsibility was to ensure the team built a solution that would profile a customer's data properly.
 - **Action:** I built one set of logs that mimicked infrastructure data: nginx, syslog, hdfs and another set that mimicked k8s logs. It's was small snapshot of Mezmo's own logs, with proprietary content stripped.  This gave the engineers the data they needed to make necessary changes.
 - **Result:** This resulted in an onboarding trial used these demo logs with Profiler citing a demo that took Kubernetes logs from 1.16 MB to 253.77 KB, a 78% reduction.  This repeatable display of log volume reduction made for a successful conference season.
+- **Management Take:** Capitalized on my customer-first perspective to ensure we had a demonstrable data profiler feature.
+- **Engineering Take**:  Used my knowledge of telemetry data to build out demo data; wire up a test scenario and prove the usefulness from a technical perspective.
 
+#### Project: Front Door Billing
+- **Situation:** Mezmo was introducing self-service Pipeline billing and front-door pricing while migrating billing from Stripe to Orb. Existing ingress metrics could double-count shared sources and include data added during processing, while pricing and rollout priorities were changing.
+- **Task:** I helped coordinate engineering delivery across these connected efforts, align technical work with product and finance decisions, and contribute directly to metering and account-management changes.
+- **Action:** 
+	- Prioritized self-service billing work and coordinated engineers as the pricing strategy evolved.
+	- Identified limitations in existing ingress metrics and contributed to source-ingress work to measure usage closer to its point of entry.
+	- Coordinated Orb migration questions across engineering, product, and finance, including customer migration responsibilities, invoice history, minimum charges, and cutover timing.
+	- Worked on the account-maintenance job and clarified safeguards around delinquent accounts, including avoiding automatic downgrades for enterprise customers.
+- **Result:** I helped keep the work moving through shifting priorities while building a foundation for more accurate usage-based billing and Orb-based account management. When the self-service pricing approach was reconsidered, I kept front-door work focused on capabilities that could also support contract customers.
+- **Management Take:** Ensuring all stakeholders are properly involved; deadlines were met and goals were accomplished.  I was willing to wear many hats to get this done.
+- **Engineering Take**:  With my knowledge of Node.js, Postgres and kubernetes, built critical migration and jobs to manage these accounts and changes.
 
 #### Process Improvement Examples
 - Situation: Our design team’s updates made it difficult to distinguish what was settled from what was still changing. Task: I needed to make design handoffs clearer and reduce friction with my team. Action: I worked with the design team to establish a Jira process for sharing static, incremental updates. Result: This significantly reduced friction between my team and design.

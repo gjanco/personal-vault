@@ -46,3 +46,5 @@ tags: [skill-1, skill-2, domain-1]
 - **Task:** Explain what your specific responsibility or goal was in that situation (e.g., _"I was tasked with leading a 4-engineer team to migrate the pipeline without disrupting downstream reporting"_).
 - **Action:** Describe the exact steps **you** took to address the problem. Focus on your individual contributions ("I" rather than "we"), key decisions, trade-offs, and tools used.
 - **Result:** Share the quantifiable and qualitative outcomes of your actions. Highlight metrics, business impact, and what you learned (e.g., _"Cut p99 latency by 42% and saved $180k/year in compute costs"_).
+- **Management Take:** How to frame this from a management perspective
+- **Engineering Take**:  How to frame this from a technical perspective
