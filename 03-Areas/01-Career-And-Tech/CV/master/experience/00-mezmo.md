@@ -42,10 +42,12 @@ tags:
   - **Track B Pitch (e.g., Staff IC):** Understanding the github and openAPI setup.
 
 #### Project: Data Profiler
-- **Situation:** Set the scene and give the necessary details of your example. Describe the context, team, or baseline problem (e.g., _"Our legacy monolith was dropping 5% of events during peak traffic"_).
-- **Task:** Explain what your specific responsibility or goal was in that situation (e.g., _"I was tasked with leading a 4-engineer team to migrate the pipeline without disrupting downstream reporting"_).
-- **Action:** Describe the exact steps **you** took to address the problem. Focus on your individual contributions ("I" rather than "we"), key decisions, trade-offs, and tools used.
-- **Result:** Share the quantifiable and qualitative outcomes of your actions. Highlight metrics, business impact, and what you learned (e.g., _"Cut p99 latency by 42% and saved $180k/year in compute costs"_).
+- **Situation:** I was handed the data profiler project just before our conference season and found that while it worked correctly, it did not respond to realistic customer data in an understandable way.  It was meant to give users a tool to evaluate their logs and give them patterns in which they could then reduce that volume by introducing processors that would reduce this volume.  In a test of 5 different types of customer data, it only showed 2 of them well.
+- **Task:** My responsibility was to ensure the team built a solution that would profile a customer's data properly.
+- **Action:** I built one set of logs that mimicked infrastructure data: nginx, syslog, hdfs and another set that mimicked k8s logs. It's was small snapshot of Mezmo's own logs, with proprietary content stripped.  This gave the engineers the data they needed to make necessary changes.
+- **Result:** This resulted in an onboarding trial used these demo logs with Profiler citing a demo that took Kubernetes logs from 1.16 MB to 253.77 KB, a 78% reduction.  This repeatable display of log volume reduction made for a successful conference season.
+
+
 #### Micro-Log:
 - #product Taking the ADRs that have been generated for various projects and creating Gemini Notebooks to build a better understanding for myself and the field.
 - #marketing Built three 31 days demo videos: [Lambda](https://lnkd.in/p/gKjSuQZh), [AWS Perms](https://www.linkedin.com/posts/mezmo_31daysofaura-opensourcesre-agenticsre-activity-7500337069034991616-ocmW?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAvrT4BLIlEyZaKSX2j46C23Qy59MkTu8s), [Windows](https://www.linkedin.com/posts/mezmo_31daysofaura-agenticsre-aurafarming-activity-7497422928368529408-xTzA?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAvrT4BLIlEyZaKSX2j46C23Qy59MkTu8s)
