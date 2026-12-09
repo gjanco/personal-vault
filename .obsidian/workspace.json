@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03-Areas/01-Career-And-Tech/CV/master/experience/00-mezmo.md",
+                "file": "03-Areas/01-Career-And-Tech/Tools and Tips.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00-mezmo"
+              "title": "Tools and Tips"
             }
           },
           {
@@ -215,8 +215,8 @@
   },
   "active": "f4fb985505bf1739",
   "lastOpenFiles": [
-    "03-Areas/01-Career-And-Tech/CV/master/experience/00-mezmo.md",
     "99-Meta/templates/Job or Project Template.md",
+    "03-Areas/01-Career-And-Tech/CV/master/experience/00-mezmo.md",
     "03-Areas/01-Career-And-Tech/Tools and Tips.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/20-ciber.md",
     "README.md",
