@@ -11,6 +11,10 @@ tags:
   - rust
   - kafka
   - distributed-systems
+  - terraform
+  - postgres
+  - mongodb
+  - telemetry
 ---
 ### Summary & Scope
 - Led a team of 8 diverse engineers, with 90%+ retention, through multiple high-impact projects.  Regularly coached and mentored to support career growth and engagement.
@@ -61,6 +65,26 @@ tags:
 - **Management Take:** Ensuring all stakeholders are properly involved; deadlines were met and goals were accomplished.  I was willing to wear many hats to get this done.
 - **Engineering Take**:  With my knowledge of Node.js, Postgres and kubernetes, built critical migration and jobs to manage these accounts and changes.
 
+#### Project: Pipeline Restoration
+- **Situation:** Customers needed a more flexible way to retrieve archived logs. The existing Log Analysis restoration process could require restoring a full hour of data even when only a subset was relevant. Azure support was also a priority for 84.51.
+- **Task:** Help shape and deliver an archive-and-restore workflow that connected Log Analysis, Pipeline, and cloud storage, allowing customers to process archived data before restoring it.
+- **Action:**
+	- I proposed an epic to reuse and extend restoration jobs: support multiple provider credentials, time-based search, flexible file selection, streaming into Pipeline, and a new restoration source.
+	- I worked with engineering and product on the end-to-end workflow and usability decisions, including combining restoration tabs and limiting restoration targets to published Pipeline nodes. ⁠
+	- I drafted documentation for the archive destination, restoration source, and workflow, incorporating engineering feedback on supported data formats. I also coordinated the beta rollout and release communications.
+- **Result:** Pipeline archiving and rehydration launched in beta in May 2024. My team’s recorded wins included archiving Pipeline data to S3 and Azure and restoring data from Log Analysis or cloud storage into Pipeline. I later shared a demo of the archive and restoration workflows.  This resulted in an average 40% reduction in costs related to log restoration.
+- **Management Take:** I stepped into a broader range of roles like Product and Design to paint a wholistic picture of what we needed to build.
+- **Engineering Take**:  Took the initiative to code a few different portions of the solution including an [S3 Restoration tool](https://github.com/mezmo/pipeline-restoration-s3)
+
+#### Project: SCIM
+- **Situation:** Enterprise customers and prospects were asking for SCIM support so they could manage Mezmo users through their existing identity providers. It was an important capability for serving larger organizations and moving up-market. ⁠
+- **Task:** I was accountable for the SCIM support epic and helped guide a solution that would fit Mezmo’s enterprise account model, support automated user and group management, and be practical for customers to configure and validate. 
+- **Action**
+	- **Coordinated the direction and delivery.** I brought product and engineering together through the kickoff and follow-up discussions. The agreed scope was SCIM 2.0 for enterprise organizations, with identity-provider groups mapped to existing Mezmo accounts and an enterprise-scoped API.
+	- **Tested against a real customer scenario.** To validate Azure integration for Deluxe, I arranged a test environment and personally investigated a provisioning failure. I traced it to an Azure user-schema extension that the endpoint did not accept, documented the issue, and worked with Sergey on the fix.
+	- **Drove readiness and usability.** I created the SCIM setup documentation, requested a final independent test before release, and helped the team distinguish successful provisioning from an unrelated Azure SAML login limitation in the development environment.
+- **Result:** The SCIM epic is marked **Done**, and I recorded SCIM support among the 2024 wins. In final Azure testing, the tester confirmed that the documented provisioning flow worked and was satisfied with Sergey’s fix, which then moved through review. My contribution combined project direction, hands-on technical validation, and release coordination.
+
 #### Process Improvement Examples
 - Situation: Our design team’s updates made it difficult to distinguish what was settled from what was still changing. Task: I needed to make design handoffs clearer and reduce friction with my team. Action: I worked with the design team to establish a Jira process for sharing static, incremental updates. Result: This significantly reduced friction between my team and design.
 - Situation: Some completed work was not making it all the way to customers. Task: I wanted to ensure features were fully delivered, not left waiting on final steps. Action: I reintroduced a process with Product to drive completion of items such as documentation and feature-flag removal. Result: This helped prevent features from being left unreleased.
@@ -76,3 +100,4 @@ tags:
 - #engineering I updated https://github.com/logdna/logdna-s3 to be able to support our new ingestion method (pipeline)
 - #engineering I added auto-resolve to alerts in our Terraform provider: https://github.com/logdna/terraform-provider-logdna/issues/67
 - #engineering I automated deployment of our Terraform Provider
+- #product I guided our product and design team to utilize Jira tickets rather than ad-hoc requests for changes and enhancements.
