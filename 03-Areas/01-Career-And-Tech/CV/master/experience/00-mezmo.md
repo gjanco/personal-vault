@@ -85,6 +85,13 @@ tags:
 	- **Drove readiness and usability.** I created the SCIM setup documentation, requested a final independent test before release, and helped the team distinguish successful provisioning from an unrelated Azure SAML login limitation in the development environment.
 - **Result:** The SCIM epic is marked **Done**, and I recorded SCIM support among the 2024 wins. In final Azure testing, the tester confirmed that the documented provisioning flow worked and was satisfied with Sergey’s fix, which then moved through review. My contribution combined project direction, hands-on technical validation, and release coordination.
 
+#### Project: OpenTelemetry
+- **Situation:** OpenTelemetry (Otel) has grown as to become a standard in metrics, logs and trace collection.  Mezmo was not using this standard yet.
+- **Task:** I made it a point to learn Otel myself and lead Mezmo into Otel adoption.
+- **Action:** I stood up the otel-demo so we could learn more about it and implement tooling on Otel.  I also directed my team to add Otel import and export mechanisms.  I worked toward migrating customers onto Otel collector.
+- **Result:** We have a more consistent experience for our customers.  Joining in on standard allows us to tap into a larger customer base that are already using this technology.
+- **Management Take:** Taking initiative in leading the company toward an emerging technology.
+- **Engineering Take**:  My technical capabilities of understanding a new standard and coordinating with my team to align with it.
 #### Process Improvement Examples
 - Situation: Our design team’s updates made it difficult to distinguish what was settled from what was still changing. Task: I needed to make design handoffs clearer and reduce friction with my team. Action: I worked with the design team to establish a Jira process for sharing static, incremental updates. Result: This significantly reduced friction between my team and design.
 - Situation: Some completed work was not making it all the way to customers. Task: I wanted to ensure features were fully delivered, not left waiting on final steps. Action: I reintroduced a process with Product to drive completion of items such as documentation and feature-flag removal. Result: This helped prevent features from being left unreleased.
