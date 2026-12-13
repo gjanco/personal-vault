@@ -11,3 +11,4 @@ Jesus wedding
 
 Joy has a history.  Joy and laughter are rooted in what God has done.
 
+[Nehemiah 8:9-10 - NASB](https://www.biblegateway.com/passage/?search=Nehemiah+8:9-10&version=nasb)
