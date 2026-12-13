@@ -1,6 +1,6 @@
 {
-  "bibleVersion": "bbe",
-  "defaultBibleVersion": "bbe",
+  "bibleVersion": "nasb",
+  "defaultBibleVersion": "nasb",
   "offlineMode": false,
   "referenceLinkPosition": "Header",
   "verseFormatting": "Single Line",
