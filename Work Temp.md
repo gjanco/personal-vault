@@ -1,0 +1,1 @@
+- talk about how I slot people in thinking about how their qualities match up with the company's needs.

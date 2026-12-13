@@ -76,3 +76,4 @@ DRAFT: PLEASE DO NOT USE IN AI EVALUATION BELOW HERE
 - Lots of work on Import: [https://ringtail.ca.nuix.com/RingtailHelp/en/RMC/Project_Source_Files/Case_Admin/Manage_Documents/Imports/IMPEX_Import_flat_files.htm](https://ringtail.ca.nuix.com/RingtailHelp/en/RMC/Project_Source_Files/Case_Admin/Manage_Documents/Imports/IMPEX_Import_flat_files.htm)
 - Productions
 - Variable builder
+- **people**: talk about how I grew other teams out of my own team several times.
