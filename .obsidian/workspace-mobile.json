@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Joy.md",
+                "file": "Embracing the journey.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Joy"
+              "title": "Embracing the journey"
             }
           }
         ],
@@ -213,11 +213,14 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-bible-reference:Bible Verse Lookup": false
     }
   },
   "active": "93e53907f77f0f8f",
   "lastOpenFiles": [
+    "03-Areas/03-Faith-And-Personal/Embracing the journey.md",
+    "03-Areas/03-Faith-And-Personal/Joy.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
     "Work Temp.md",
     "03-Areas/01-Career-And-Tech/Tools and Tips.md",
@@ -225,14 +228,12 @@
     "03-Areas/01-Career-And-Tech/CV/master/education.md",
     "03-Areas/01-Career-And-Tech/CV/master/projects.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/00-mezmo.md",
-    "Joy.md",
     "03-Areas/03-Faith-And-Personal/Praying like Jesus prays.md",
     "Embracing the journey.md",
     "README.md",
     "00-Inbox/Shannon Notes.md",
     "99-Meta/templates/Job or Project Template.md",
     "99-Meta/templates",
-    "03-Areas/03-Faith-And-Personal/Embracing the journey.md",
     "03-Areas/README.md",
     "01-Journal/Counseling.md",
     "01-Journal/Thoughts.md",
