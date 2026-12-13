@@ -8,3 +8,4 @@
 ## When your world's been rocked
 - My dreams for my kids are for them to be happy and healthy.  
 	- I don't fully understand people only seeing marriage/kids being the only dream.  And what about adoption.
+---
