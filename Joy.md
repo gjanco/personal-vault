@@ -9,3 +9,4 @@ Can Christians have fun?
 [Luke 7:34 - NASB](https://www.biblegateway.com/passage/?search=Luke+7:34&version=nasb)
 Jesus wedding
 
+Joy has a history.  Joy and laughter are rooted in what God has done.
