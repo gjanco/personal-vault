@@ -1,0 +1,80 @@
+{
+  "bibleVersion": "bbe",
+  "defaultBibleVersion": "bbe",
+  "offlineMode": false,
+  "referenceLinkPosition": "Header",
+  "verseFormatting": "Single Line",
+  "verseNumberFormatting": "1. ",
+  "multiChapterSeparatorFormat": "Chapter Separator",
+  "showChapterNumberInSeparator": true,
+  "verseSegmentSeparatorFormat": "Verse Separator",
+  "collapsibleVerses": false,
+  "enableHyperlinking": true,
+  "linkOnlyMode": true,
+  "showVerseTranslation": true,
+  "bookTagging": false,
+  "bookTaggingFormat": "{{book}}",
+  "chapterTagging": false,
+  "chapterTaggingFormat": "{{book}}{{chapter}}",
+  "enableBibleVerseLookupRibbon": false,
+  "bookBacklinking": "None",
+  "chapterBacklinking": "None",
+  "bibleVersionStatusIndicator": "Short",
+  "displayBibleIconPrefixAtHeader": true,
+  "internalLinkingFormat": "None",
+  "enableInternalLinking": "None",
+  "logosFallbackVersion": "niv2011",
+  "sourceOfReference": "biblegateway",
+  "bookNameLanguage": "Version-Specific",
+  "verseCache": {
+    "version": 1,
+    "translations": {
+      "bbe": {
+        "Psalm|126": {
+          "1": {
+            "book_id": "PSA",
+            "book_name": "Psalms",
+            "chapter": 126,
+            "verse": 1,
+            "text": "<A Song of the going up.> When the Lord made a change in Zion's fate, we were like men in a dream."
+          },
+          "2": {
+            "book_id": "PSA",
+            "book_name": "Psalms",
+            "chapter": 126,
+            "verse": 2,
+            "text": "Then our mouths were full of laughing, and our tongues gave a glad cry; they said among the nations, The Lord has done great things for them."
+          },
+          "3": {
+            "book_id": "PSA",
+            "book_name": "Psalms",
+            "chapter": 126,
+            "verse": 3,
+            "text": "The Lord has done great things for us; because of which we are glad."
+          },
+          "4": {
+            "book_id": "PSA",
+            "book_name": "Psalms",
+            "chapter": 126,
+            "verse": 4,
+            "text": "Let our fate be changed, O Lord, like the streams in the South."
+          },
+          "5": {
+            "book_id": "PSA",
+            "book_name": "Psalms",
+            "chapter": 126,
+            "verse": 5,
+            "text": "Those who put in seed with weeping will get in the grain with cries of joy."
+          },
+          "6": {
+            "book_id": "PSA",
+            "book_name": "Psalms",
+            "chapter": 126,
+            "verse": 6,
+            "text": "Though a man may go out weeping, taking his vessel of seed with him; he will come again in joy, with the corded stems of grain in his arms."
+          }
+        }
+      }
+    }
+  }
+}
