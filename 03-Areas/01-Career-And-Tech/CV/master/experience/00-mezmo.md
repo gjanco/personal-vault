@@ -24,7 +24,7 @@ tags:
 ### Raw Stories & Project Log (Do Not Export)
 
 #### Project: Migration to Mintlify
-- **Track Tags:** `budget, documentation, IT`
+- **Track Tags:** #budget, #documentation, #IT
 - **1. Scope & Baseline:**
   - **Problem:** We had an antiquated documentation system (developerhub) that was hard to coordinate on. It used to tell system to coordinate rather than using GitHub.  Our main driver was what it rendered us with a bad AIO score. 
   - **Business Stakes:** It was critical of business because we needed to be found by AI engines and other AI agents.

@@ -17,22 +17,51 @@ start_date: 2006-04
 end_date: 2021-10
 location: Pittsburgh, Pa
 tags:
+  - ASP-NET
+  - HTML
 company_context: An eDiscovery and legal review tool built to speed up document review with AI-assisted workflows and pre-built models.  $175 annual revenue. 400 employees
 ---
 
 ## Engineering Manager II (April 2014 - Oct 2021)
+### Summary and Scope
+- Recognized leader in the development organization.  Managed my team and consistently gave accurate projections of work.  Delivered on my commitments.
+- Built and scaled distributed services teams from 2 to 12  engineers, hired technical contributors and retained high performers.
+
 
 ## Senior Software Engineer II (April 2011 - April 2014)
+### Summary and Scope
+- Growing in breadth and experience establishing myself as a leader.  
+- Worked with my team to redesign Ringtail to use a new front-end framework.
 
 ## Senior Software Engineer (April 2007 - April 2011)
+### Summary and Scope
+- As our team became the main office for building Ringtail, I learned built and maintained many aspects of the product.
+- Worked with my team to rebuild the backend from Classic ASP to ASP.net
 
 ## Software Engineer II (April 2006 - April 2007)
 ### Summary and Scope
 As a consultant for FTI, much of my work has been to create solutions for FTI’s main product, Ringtail – a litigation lifecycle solution. Most of these solutions are created in C# [ASP.NET](http://asp.net/). My job was creating custom solutions to dovetail the main application, and in some cases integrating these solutions with the main application.
 
-### Projects
-
-#### Web Based Content Management System
+### Raw Stories & Project Log (Do Not Export)
+#### Project: Title
+- **Track Tags:** #Java, #AWS, #Linux, #scalable
+- **1. Scope & Baseline:**
+  - **Problem:** Long running jobs ran on windows servers.  The largest of these jobs was that of ingesting documents into Ringtail.  The problem was that of capacity.  We would either not have enough for a large ingestion job, or unused capacity.
+  - **Business Stakes:** Loading documents into Ringtail was a very critical part of the business workflow.  Customers would need to wait until this process completed to begin reviewing documents. 
+  - **Scale:** Some ingestion jobs could be several terabytes in size. 
+- **2. My Specific Ownership:**
+  - **My Role:** As our main ingestion tooling was built in Java, I architected a mechanism that called out to a lambda function.  This function would create an EC2 instance that would load in the ingestion job waiting.  This allowed us to scale up and down as the needs demanded.
+  - **Team & Stakeholders:** My team and Systems Administrators as needed.
+- **3. Friction & Execution:**
+  - **Obstacles:** This solution could only run in our Saas environment and not in our on-premesis customers environments.
+  - **Resolution:** This was acceptable as the ingestion java container would be equivalent in both environments.
+- **4. Quantifiable Outcomes & Proof:**
+  - **Hard Metrics:** We were able to ingest seven times as much data than with the static windows worker method.
+  - **Qualitative Wins:** This also introduced a measurable savings as we no longer had to stand up as many static windows instances.
+- **5. Role-Track Framing (Notes for AI):**
+  - **Track A Pitch (e.g., EM):** Taking the initiative to explore alternatives to our windows ingestion systems.
+  - **Track B Pitch (e.g., Staff IC):** Exploring newer and non-familiar technology and using it in innovative ways.
+#### Project: Web Based Content Management System
 - Issue: Client needed a solution for managing website content.
 - Solution: Using a third party java based HTML editor, I built a three-tiered content management system for organizing, editing and archiving content. This system was created using C#.NET and MS-SQL and was later ported to an Oracle version.
 
