@@ -26,6 +26,7 @@
   "logosFallbackVersion": "niv2011",
   "sourceOfReference": "biblegateway",
   "bookNameLanguage": "Version-Specific",
+  "advancedSettings": false,
   "verseCache": {
     "version": 1,
     "translations": {
