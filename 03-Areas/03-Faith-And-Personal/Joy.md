@@ -10,3 +10,4 @@ Can Christians have fun?
 Jesus wedding
 
 Joy has a history.  Joy and laughter are rooted in what God has done.
+
