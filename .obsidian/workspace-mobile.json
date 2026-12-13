@@ -27,16 +27,44 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Embracing the journey.md",
+                "file": "03-Areas/03-Faith-And-Personal/Praying like Jesus prays.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Embracing the journey"
+              "title": "Praying like Jesus prays"
+            }
+          },
+          {
+            "id": "864fb6abf257804d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sunday.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sunday"
+            }
+          },
+          {
+            "id": "62d7ff196f6c611c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -188,10 +216,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "5e28d865536a619b",
+  "active": "62d7ff196f6c611c",
   "lastOpenFiles": [
-    "README.md",
+    "Sunday.md",
+    "Untitled.md",
+    "03-Areas/03-Faith-And-Personal/Praying like Jesus prays.md",
     "Embracing the journey.md",
+    "README.md",
     "03-Areas/01-Career-And-Tech/Tools and Tips.md",
     "00-Inbox/Shannon Notes.md",
     "99-Meta/templates/Job or Project Template.md",
@@ -201,7 +232,6 @@
     "01-Journal/Counseling.md",
     "01-Journal/Thoughts.md",
     "03-Areas/03-Faith-And-Personal/The long road home.md",
-    "03-Areas/03-Faith-And-Personal/Praying like Jesus prays.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/50-big-pixel.md",
     "99-Meta",
     "98-Archive",
