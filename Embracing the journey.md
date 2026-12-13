@@ -1,0 +1,1 @@
+This group is helping me think about this more than just burying it.  I 
