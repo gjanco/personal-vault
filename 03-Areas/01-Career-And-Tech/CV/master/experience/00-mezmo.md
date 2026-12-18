@@ -17,8 +17,7 @@ tags:
   - telemetry
 ---
 ### Summary & Scope
-- Led a team of 8 diverse engineers, with 90%+ retention, through multiple high-impact projects.  Regularly coached and mentored to support career growth and engagement.
-- Responsible for talent acquisition, with a retention rate of over 90%.
+- Led a team of 8 diverse engineers, with over 90% retention, through multiple high-impact projects.  Responsible for talent acquisition.  Regularly coached and mentored to support career growth and engagement.
 - Collaborated with product, design, solutions engineering, and others to deliver highly scalable  observability pipeline, log analysis, and AI solutions for our customers.
 
 ### Raw Stories & Project Log (Do Not Export)
