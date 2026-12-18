@@ -33,7 +33,7 @@ tags:
   - **Team & Stakeholders:** Marketing and Product
   - **Trade-offs & Decisions:** While I took input from others, I was the final decision maker in this update.
 - **3. Friction & Execution:**
-  - **Obstacles:** There was pushback because of the lack of a particular feature that would combine API definitions into one wholistic definition. 
+  - **Obstacles:** There was pushback because of the lack of a particular feature that would combine API definitions into one holistic definition. 
   - **Resolution:** I worked with my engineering team to combine the definitions before upload.
   - **Tech & Methods:** `OpenAPI, Git`
 - **4. Quantifiable Outcomes & Proof:**
@@ -47,7 +47,7 @@ tags:
 #### Project: Data Profiler
 - **Situation:** I was handed the data profiler project just before our conference season and found that while it worked correctly, it did not respond to realistic customer data in an understandable way.  It was meant to give users a tool to evaluate their logs and give them patterns in which they could then reduce that volume by introducing processors that would reduce this volume.  In a test of 5 different types of customer data, it only showed 2 of them well.
 - **Task:** My responsibility was to ensure the team built a solution that would profile a customer's data properly.
-- **Action:** I built one set of logs that mimicked infrastructure data: nginx, syslog, hdfs and another set that mimicked k8s logs. It's was small snapshot of Mezmo's own logs, with proprietary content stripped.  This gave the engineers the data they needed to make necessary changes.
+- **Action:** I built one set of logs that mimicked infrastructure data: nginx, syslog, hdfs and another set that mimicked k8s logs. It was small snapshot of Mezmo's own logs, with proprietary content stripped.  This gave the engineers the data they needed to make necessary changes.
 - **Result:** This resulted in an onboarding trial used these demo logs with Profiler citing a demo that took Kubernetes logs from 1.16 MB to 253.77 KB, a 78% reduction.  This repeatable display of log volume reduction made for a successful conference season.
 - **Management Take:** Capitalized on my customer-first perspective to ensure we had a demonstrable data profiler feature.
 - **Engineering Take**:  Used my knowledge of telemetry data to build out demo data; wire up a test scenario and prove the usefulness from a technical perspective.

@@ -19,7 +19,7 @@ location: Pittsburgh, Pa
 tags:
   - ASP-NET
   - HTML
-company_context: An eDiscovery and legal review tool built to speed up document review with AI-assisted workflows and pre-built models.  $175 annual revenue. 400 employees
+company_context: An eDiscovery and legal review tool built to speed up document review with AI-assisted workflows and pre-built models.  $175M annual revenue. 400 employees
 ---
 
 ## Engineering Manager II (April 2014 - Oct 2021)
@@ -53,7 +53,7 @@ As a consultant for FTI, much of my work has been to create solutions for FTI’
   - **My Role:** As our main ingestion tooling was built in Java, I architected a mechanism that called out to a lambda function.  This function would create an EC2 instance that would load in the ingestion job waiting.  This allowed us to scale up and down as the needs demanded.
   - **Team & Stakeholders:** My team and Systems Administrators as needed.
 - **3. Friction & Execution:**
-  - **Obstacles:** This solution could only run in our Saas environment and not in our on-premesis customers environments.
+  - **Obstacles:** This solution could only run in our SaaS environment and not in our on-premises customers environments.
   - **Resolution:** This was acceptable as the ingestion java container would be equivalent in both environments.
 - **4. Quantifiable Outcomes & Proof:**
   - **Hard Metrics:** We were able to ingest seven times as much data than with the static windows worker method.

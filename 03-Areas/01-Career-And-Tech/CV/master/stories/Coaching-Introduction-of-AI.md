@@ -6,7 +6,7 @@ competencies:
   - performance-management
   - coaching
   - growth
-anonymized_subject: Senior Backend Engineer (Engineer C)
+anonymized_subject: Senior Backend Engineers
 ---
 ### Introduction of AI
 

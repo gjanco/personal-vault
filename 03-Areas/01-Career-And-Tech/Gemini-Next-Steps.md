@@ -55,11 +55,11 @@ Review of the master resume in [CV/master](CV/master) against two target tracks:
 ## 3. Master Resume Cleanup & Hygiene Checklist
 
 - [ ] **Populate empty core files:** Fill in [skills.md](CV/master/skills.md) (with tiered proficiency: Hands-on Production vs. Managed/Architectural vs. Legacy, plus EM competencies) and [projects.md](CV/master/projects.md).
-- [ ] **Remove duplicate project in early roles:** `Contact Manager` (Exchange + VB.NET + .NET web service) appears almost identically in both [40-intellimark.md](CV/master/experience/40-intellimark.md) (2001–2002) and [50-big-pixel.md](CV/master/experience/50-big-pixel.md) (2000–2001, predating .NET 1.0's 2002 release). Remove it from Big Pixel.
-- [ ] **Disambiguate `Engineer C` in stories:** Both [Coaching-Introduction-of-AI.md](CV/master/stories/Coaching-Introduction-of-AI.md) and [Coaching-PIP.md](CV/master/stories/Coaching-PIP.md) use `Senior Backend Engineer (Engineer C)`. Rename one (e.g., `Engineer D`) if they are different people.
-- [ ] **Fix POV inconsistency:** [Lowering-Temperature.md](CV/master/stories/Lowering-Temperature.md) mixes second person (*"you acknowledged"*, *"you proposed"*) with first person (*"I didn't need"*). Standardize to first person.
-- [ ] **Fix typos & metadata:**
+- [x] **Remove duplicate project in early roles:** `Contact Manager` (Exchange + VB.NET + .NET web service) appears almost identically in both [40-intellimark.md](CV/master/experience/40-intellimark.md) (2001–2002) and [50-big-pixel.md](CV/master/experience/50-big-pixel.md) (2000–2001, predating .NET 1.0's 2002 release). Remove it from Big Pixel.
+- [x] **Disambiguate `Engineer C` in stories:** Both [Coaching-Introduction-of-AI.md](CV/master/stories/Coaching-Introduction-of-AI.md) and [Coaching-PIP.md](CV/master/stories/Coaching-PIP.md) use `Senior Backend Engineer (Engineer C)`. Rename one (e.g., `Engineer D`) if they are different people.
+- [x] **Fix POV inconsistency:** [Lowering-Temperature.md](CV/master/stories/Lowering-Temperature.md) mixes second person (*"you acknowledged"*, *"you proposed"*) with first person (*"I didn't need"*). Standardize to first person.
+- [x] **Fix typos & metadata:**
   - [education.md](CV/master/education.md): `Managment of Information Systems` → `Management of Information Systems` (consider adding degree level, e.g., B.S.).
   - [10-nuix.md](CV/master/experience/10-nuix.md): `$175 annual revenue` → `$175M` (verify exact figure); `Saas` → `SaaS`; `on-premesis` → `on-premises`.
   - [00-mezmo.md](CV/master/experience/00-mezmo.md): `wholistic` → `holistic`; `It's was` → `It was`.
-- [ ] **Export rule for pre-2006 roles:** Keep 1997–2006 files ([20-ciber.md](CV/master/experience/20-ciber.md) through [70-de-supernet.md](CV/master/experience/70-de-supernet.md)) in the master archive, but compress or omit pre-2006 roles on exported resumes to keep the narrative focused on modern leadership and systems work.
+- [x] **Export rule for pre-2006 roles:** Keep 1997–2006 files ([20-ciber.md](CV/master/experience/20-ciber.md) through [70-de-supernet.md](CV/master/experience/70-de-supernet.md)) in the master archive, but compress or omit pre-2006 roles on exported resumes to keep the narrative focused on modern leadership and systems work.
