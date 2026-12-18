@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "792a0343ac7dd077",
+        "id": "fce1939a948c6526",
         "type": "tabs",
         "children": [
           {
-            "id": "7212d29ae0ce7c5b",
+            "id": "9a57723f11f72f78",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": "03-Areas/01-Career-And-Tech/Gemini-Next-Steps.md",
-                "bFile": "03-Areas/01-Career-And-Tech/Gemini-Next-Steps.md",
-                "aRef": ""
+                "file": "03-Areas/01-Career-And-Tech/Gemini-Next-Steps.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: Gemini-Next-Steps  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "Gemini-Next-Steps"
             }
           }
         ]
@@ -200,7 +200,7 @@
       "obsidian-bible-reference:Bible Verse Lookup": false
     }
   },
-  "active": "7212d29ae0ce7c5b",
+  "active": "9a57723f11f72f78",
   "lastOpenFiles": [
     "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/00-mezmo.md",
