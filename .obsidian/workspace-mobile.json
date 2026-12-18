@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03-Areas/03-Faith-And-Personal/Joy.md",
+                "file": "03-Areas/01-Career-And-Tech/Gemini-Next-Steps.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Joy"
+              "title": "Gemini-Next-Steps"
             }
           }
         ],
@@ -219,9 +219,18 @@
   },
   "active": "93e53907f77f0f8f",
   "lastOpenFiles": [
+    "03-Areas/03-Faith-And-Personal/Joy.md",
+    "99-Meta/TestNode.md",
+    "99-Meta/templates/Coaching-Template.md",
+    "03-Areas/01-Career-And-Tech/Gemini-Next-Steps.md",
+    "03-Areas/01-Career-And-Tech/CV/master/stories/Lowering-Temperature.md",
+    "03-Areas/01-Career-And-Tech/CV/master/stories/Coaching-SeniorIV-SeniorV.md",
+    "03-Areas/01-Career-And-Tech/CV/master/stories/Coaching-Senior-Never-Finish.md",
+    "03-Areas/01-Career-And-Tech/CV/master/stories/Coaching-PIP.md",
+    "03-Areas/01-Career-And-Tech/CV/master/stories/Coaching-Introduction-of-AI.md",
+    "03-Areas/01-Career-And-Tech/CV/master/stories",
     "03-Areas/03-Faith-And-Personal/Embracing the journey.md",
     "Embracing the journey.md",
-    "03-Areas/03-Faith-And-Personal/Joy.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
     "Work Temp.md",
     "03-Areas/01-Career-And-Tech/Tools and Tips.md",
@@ -245,11 +254,6 @@
     "03-Areas/03-Faith-And-Personal",
     "03-Areas/02-Home-And-Family",
     "02-Projects",
-    "01-Journal",
-    "00-Inbox",
-    "01-Career/CV/master/education.md",
-    "03-Areas/01-Career-And-Tech/CV/master/experience/20-ciber.md",
-    "01-Career/CV/master/experience/nuix.md",
-    "01-Career/CV/master/experience/mezmo.md"
+    "01-Journal"
   ]
 }
