@@ -11,14 +11,14 @@
             "id": "7212d29ae0ce7c5b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
-                "mode": "source",
-                "source": false
+                "aFile": "03-Areas/01-Career-And-Tech/Gemini-Next-Steps.md",
+                "bFile": "03-Areas/01-Career-And-Tech/Gemini-Next-Steps.md",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "10-nuix"
+              "icon": "diff",
+              "title": "Diff: Gemini-Next-Steps  (Working Tree)"
             }
           }
         ]
@@ -202,6 +202,7 @@
   },
   "active": "7212d29ae0ce7c5b",
   "lastOpenFiles": [
+    "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/00-mezmo.md",
     "03-Areas/01-Career-And-Tech/CV/master/stories/Coaching-Introduction-of-AI.md",
     "99-Meta/templates/Job or Project Template.md",
@@ -218,7 +219,6 @@
     "03-Areas/01-Career-And-Tech/CV/master/experience/40-intellimark.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/30-ajilon.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/20-ciber.md",
-    "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
     "03-Areas/01-Career-And-Tech/CV/master/stories",
     "03-Areas/01-Career-And-Tech/CV/master/skills.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/70-de-supernet.md",
