@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
+                "file": "03-Areas/01-Career-And-Tech/Gemini-Next-Steps.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "10-nuix"
+              "title": "Gemini-Next-Steps"
             }
           },
           {
@@ -216,8 +216,9 @@
   },
   "active": "72bd607c8fecc6fd",
   "lastOpenFiles": [
-    "03-Areas/01-Career-And-Tech/CV/master/stories/Scalable-Ingestion-AWS.md",
+    "03-Areas/01-Career-And-Tech/CV/master/experience/00-mezmo.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
+    "03-Areas/01-Career-And-Tech/CV/master/stories/Scalable-Ingestion-AWS.md",
     "03-Areas/01-Career-And-Tech/Gemini-Next-Steps.md",
     "03-Areas/01-Career-And-Tech/CV/master/stories/Golang-S3-Uploader.md",
     "03-Areas/01-Career-And-Tech/CV/master/stories/Org-Scaling-Spinning-Out-Teams.md",
@@ -225,7 +226,6 @@
     "03-Areas/01-Career-And-Tech/CV/master/projects.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/50-big-pixel.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/40-intellimark.md",
-    "03-Areas/01-Career-And-Tech/CV/master/experience/00-mezmo.md",
     "03-Areas/01-Career-And-Tech/CV/master/stories/Lowering-Temperature.md",
     "03-Areas/01-Career-And-Tech/CV/master/education.md",
     "03-Areas/01-Career-And-Tech/CV/master/stories/Coaching-Introduction-of-AI.md",
