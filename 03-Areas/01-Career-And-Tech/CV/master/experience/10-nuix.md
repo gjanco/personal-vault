@@ -24,8 +24,11 @@ company_context: An eDiscovery and legal review tool built to speed up document 
 
 ## Engineering Manager II (April 2014 - Oct 2021)
 ### Summary and Scope
-- Recognized leader in the development organization.  Managed my team and consistently gave accurate projections of work.  Delivered on my commitments.
-- Built and scaled distributed services teams from 2 to 12  engineers, hired technical contributors and retained high performers.
+- Recognized leader in the development organization. Managed my team and consistently gave accurate projections of work. Delivered on my commitments.
+- Built and scaled distributed services teams from 2 to 12 engineers; served as primary hiring decision-maker, personally hiring and ramping ~12 engineers using self-authored onboarding guides while retaining high performers.
+- Repeatedly operated as a team incubator, grooming senior engineers through delegated ownership and spinning off ~4 new teams over 7.5 years to expand parallel engineering capacity.
+- Led elastic scaling of SaaS document ingestion (multi-TB jobs) from static Windows workers to on-demand AWS Lambda + EC2 orchestration compatible with the existing distributed processing system, increasing ingestion throughput 7x while reducing static infrastructure footprint.
+- Architected and remained hands-on delivering a cross-platform, resumable Go (Golang) S3 uploader to replace Aspera—eliminating third-party licensing costs while enabling up to 500 GB uploads 5x faster than browser-based transfers.
 
 
 ## Senior Software Engineer II (April 2011 - April 2014)
@@ -44,41 +47,51 @@ As a consultant for FTI, much of my work has been to create solutions for FTI’
 
 ### Raw Stories & Project Log (Do Not Export)
 #### Project: Scalable Ingestion
-- **Track Tags:** #Java, #AWS, #Linux, #scalable
+- **Track Tags:** #Java, #AWS, #Linux, #scalable, #architecture-tradeoffs
 - **1. Scope & Baseline:**
-  - **Problem:** Long running jobs ran on windows servers.  The largest of these jobs was that of ingesting documents into Ringtail.  The problem was that of capacity.  We would either not have enough for a large ingestion job, or unused capacity.
-  - **Business Stakes:** Loading documents into Ringtail was a very critical part of the business workflow.  Customers would need to wait until this process completed to begin reviewing documents. 
-  - **Scale:** Some ingestion jobs could be several terabytes in size. 
+  - **Problem:** Long-running jobs ran on static Windows servers. The largest of these was ingesting documents into Ringtail, causing a capacity mismatch: either not enough capacity for large jobs or idle unused capacity.
+  - **Trigger:** A large influx of customer data in our SaaS environment made the static worker model untenable.
+  - **Business Stakes:** Loading documents into Ringtail was a critical part of the business workflow. Customers had to wait until ingestion completed before beginning legal review.
+  - **Scale:** Some ingestion jobs could be several terabytes in size.
 - **2. My Specific Ownership:**
-  - **My Role:** As our main ingestion tooling was built in Java, I architected a mechanism that called out to a lambda function.  This function would create an EC2 instance that would load in the ingestion job waiting.  This allowed us to scale up and down as the needs demanded.
+  - **My Role:** Because our main ingestion tooling was built in Java and plugged into an existing home-built distributed processing system, I architected and stayed directly involved in building a mechanism that called out to an AWS Lambda function to launch on-demand EC2 instances running the waiting ingestion job.
+  - **Trade-offs & Decisions:** Chose EC2 (launched via Lambda) over newer container/orchestration options because it offered the best compatibility with our existing home-built distributed processing system and avoided a costly rewrite.
   - **Team & Stakeholders:** My team and Systems Administrators as needed.
 - **3. Friction & Execution:**
-  - **Obstacles:** This solution could only run in our SaaS environment and not in our on-premises customers environments.
-  - **Resolution:** This was acceptable as the ingestion java container would be equivalent in both environments.
+  - **Obstacles:** This orchestration could only run in our SaaS environment and not in on-premises customers' environments.
+  - **Resolution:** Accepted that trade-off deliberately because the underlying Java ingestion container remained equivalent across both environments—giving SaaS elastic scale without fracturing core product logic.
 - **4. Quantifiable Outcomes & Proof:**
-  - **Hard Metrics:** We were able to ingest seven times as much data than with the static windows worker method.
-  - **Qualitative Wins:** This also introduced a measurable savings as we no longer had to stand up as many static windows instances.
+  - **Hard Metrics:** Ingested **7x** more data than with the static Windows worker method.
+  - **Qualitative Wins:** Met the surge in SaaS customer demand and delivered measurable infrastructure savings by reducing the number of static Windows instances kept online.
 - **5. Role-Track Framing (Notes for AI):**
-  - **Track A Pitch (e.g., EM):** Taking the initiative to explore alternatives to our windows ingestion systems.
-  - **Track B Pitch (e.g., Staff IC):** Exploring newer and non-familiar technology and using it in innovative ways.
+  - **Track A Pitch (e.g., EM):** Taking the initiative to modernize static Windows ingestion pragmatically—aligning team and SysAdmins around a low-risk path that met customer demand.
+  - **Track B Pitch (e.g., Staff IC):** Pairing serverless triggers (Lambda) with EC2 to preserve compatibility with an existing distributed processing system and maintain SaaS/on-prem container parity.
+- **Optional Details to Add Later:**
+  - Approximate year and peak queue/growth numbers (TB/day or customer count).
+  - Exact split between what you personally built/prototyped vs. what your team and SysAdmins implemented and operated.
+  - Any friction navigated (SysAdmins, IAM/security, cost guardrails, instance cleanup/retry handling) and approximate AWS cost savings % or wait-time reduction.
 
 #### Project: Golang S3 Uploader
-- **Track Tags:** #Golang, #AWS, #S3
+- **Track Tags:** #Golang, #AWS, #S3, #build-vs-buy, #cost-reduction
 - **1. Scope & Baseline:**
-  - **Problem:** Ringtail used S3 as a staging area for large files it intended to ingest.  We needed a tool that would maximize the upload to S3.  It needed to be faster and more reliable than the browser for upload.
-  - **Business Stakes:** The faster we could get documents uploaded the sooner customers could review those documents.
-  - **Scale:**  Up to 500Gb files
+  - **Problem:** Ringtail used S3 as a staging area for large files it intended to ingest. We relied on Aspera (incurring ongoing licensing costs), while browser-based uploads were too slow and unreliable for multi-hundred-gigabyte files.
+  - **Business Stakes:** Eliminating Aspera licensing costs while getting documents uploaded faster so customers could begin reviewing sooner.
+  - **Scale:** Up to 500 GB files.
 - **2. My Specific Ownership:**
-  - **My Role:** I architected a solution that would be built in golang so that it could be compiled for any os.
+  - **My Role:** Architected and remained directly involved alongside my team in building an in-house replacement in Go (Golang), chosen specifically for its ability to cross-compile native binaries for any OS without heavy runtime dependencies.
 - **3. Friction & Execution:**
-  - **Obstacles:** Uploading in a repeatable manner, with the capability to restart if there was an interruption.
-  - **Resolution:** This was done by keeping track of where we were in the file and what was already uploaded.
+  - **Obstacles:** Uploading large files in a repeatable manner, with the capability to restart reliably after an interruption.
+  - **Resolution:** Tracked file position and already-uploaded chunks so transfers could resume from where they left off instead of restarting from zero.
 - **4. Quantifiable Outcomes & Proof:**
-  - **Hard Metrics:** Customers could upload 5x faster than with a normal browser.
-  - **Qualitative Wins:** This client gave the customer a much more reliable way to upload.
+  - **Hard Metrics:** Customers could upload **5x faster** than with a normal browser (up to 500 GB files).
+  - **Qualitative Wins:** Gave customers a substantially more reliable upload experience and eliminated Aspera licensing costs.
 - **5. Role-Track Framing (Notes for AI):**
-  - **Track A Pitch (e.g., EM):** Seeking out the best technology for the job.
-  - **Track B Pitch (e.g., Staff IC):** Building out a solution that works for the customer.
+  - **Track A Pitch (e.g., EM):** Build-vs-buy leadership and selecting the right technology for the job to reduce third-party licensing spend and improve customer experience.
+  - **Track B Pitch (e.g., Staff IC):** Designing a cross-platform, resumable large-file uploader optimized for reliability at 500 GB scale.
+- **Optional Details to Add Later:**
+  - Annual Aspera licensing cost saved (if remembered) and rough adoption/support-ticket drop.
+  - Technical details for Staff IC interviews (S3 multipart chunk sizing, concurrency, retry/backoff, checksum verification, auth/presigned URLs).
+  - Split between your hands-on Go code vs. what the team implemented and maintained.
 #### Project: Web Based Content Management System
 - Issue: Client needed a solution for managing website content.
 - Solution: Using a third party java based HTML editor, I built a three-tiered content management system for organizing, editing and archiving content. This system was created using C#.NET and MS-SQL and was later ported to an Oracle version.

@@ -26,7 +26,7 @@ Review of the master resume in [CV/master](CV/master) against two target tracks:
 - **Cross-functional & business ownership:** Led Mintlify vendor evaluation/migration (2x engineer doc participation), Stripe-to-Orb billing coordination with Finance/Product, SCIM 2.0 enterprise readiness, and Design/Product Jira workflow improvements.
 
 ### Gaps to Fill
-- [ ] **Unpack your 7.5 years as EM II at Nuix (2014–2021):** [10-nuix.md](CV/master/experience/10-nuix.md) has only two summary bullets for your entire EM tenure there. Your draft notes mention *"how I grew other teams out of my own team several times"*—turn that and 2–3 delivery/org-scaling moments from Nuix into full STAR stories (hiring pipelines, grooming tech leads/new EMs, splitting ownership).
+- [x] **Unpack your 7.5 years as EM II at Nuix (2014–2021):** Expanded [10-nuix.md](CV/master/experience/10-nuix.md) EM II bullets and project logs (`Scalable Ingestion` and `Golang S3 Uploader`), and added [Org-Scaling-Spinning-Out-Teams.md](CV/master/stories/Org-Scaling-Spinning-Out-Teams.md) to `stories/`. *(Optional later: add annual Aspera savings, spun-off team domains, and an accurate-projections delivery story.)*
 - [ ] **Add operational, delivery, and business-impact metrics:** You have strong project metrics (78% log reduction, 40% restoration cost reduction, 7x ingestion throughput), but EM interviews also test:
   - *Delivery & reliability:* On-call health, incident/MTTR reduction, SLA improvements, or roadmap predictability metrics (back up *"consistently gave accurate projections"* at Nuix with a concrete example).
   - *Commercial impact:* For SCIM 2.0 and Front Door Billing, note what enterprise deals, ARR, or customer segments were unblocked.
@@ -47,7 +47,7 @@ Review of the master resume in [CV/master](CV/master) against two target tracks:
   - *Scale & constraints:* Throughput (events/sec, TB/day), latency/SLAs, concurrency, or failure recovery.
   - *Design trade-offs:* Why Lambda + EC2 vs. ECS/SQS/Kubernetes at Nuix? How did Front Door Billing avoid double-counting shared ingress sources without hurting pipeline latency? How were idempotency, retries, and backpressure handled in Pipeline Restoration?
   - *Authored ADRs / RFCs:* Your Micro-Log mentions turning existing ADRs into Gemini Notebooks; if you *authored* major technical ADRs/RFCs, add 2–3 to your master log.
-- [ ] **Promote the Nuix draft IC projects:** [10-nuix.md](CV/master/experience/10-nuix.md) draft notes mention **removing MSMQ from RPF** and **building a Golang S3 uploader (Aspera replacement)**. Flesh these out into full technical stories.
+- [ ] **Promote the Nuix draft IC projects:** `Golang S3 uploader` (Aspera replacement) is now fleshed out in [10-nuix.md](CV/master/experience/10-nuix.md) under `Raw Stories & Project Log`; **removing MSMQ from RPF** from the draft notes still needs to be fleshed out into a full technical project entry.
 - [ ] **Address the 12-year IC title gap explicitly:** Frame your Mezmo/Nuix technical work to distinguish **production-critical engineering** (billing jobs, S3/Terraform tooling, ingestion architecture) from **enablement/glue work** (demo data, docs, Jira setup), and prepare deliberately for live coding and distributed-systems design rounds.
 
 ---
