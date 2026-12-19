@@ -61,6 +61,24 @@ As a consultant for FTI, much of my work has been to create solutions for FTI’
 - **5. Role-Track Framing (Notes for AI):**
   - **Track A Pitch (e.g., EM):** Taking the initiative to explore alternatives to our windows ingestion systems.
   - **Track B Pitch (e.g., Staff IC):** Exploring newer and non-familiar technology and using it in innovative ways.
+
+#### Project: Golang S3 Uploader
+- **Track Tags:** #Golang, #AWS, #S3
+- **1. Scope & Baseline:**
+  - **Problem:** Ringtail used S3 as a staging area for large files it intended to ingest.  We needed a tool that would maximize the upload to S3.  It needed to be faster and more reliable than the browser for upload.
+  - **Business Stakes:** The faster we could get documents uploaded the sooner customers could review those documents.
+  - **Scale:**  Up to 500Gb files
+- **2. My Specific Ownership:**
+  - **My Role:** I architected a solution that would be built in golang so that it could be compiled for any os.
+- **3. Friction & Execution:**
+  - **Obstacles:** Uploading in a repeatable manner, with the capability to restart if there was an interruption.
+  - **Resolution:** This was done by keeping track of where we were in the file and what was already uploaded.
+- **4. Quantifiable Outcomes & Proof:**
+  - **Hard Metrics:** Customers could upload 5x faster than with a normal browser.
+  - **Qualitative Wins:** This client gave the customer a much more reliable way to upload.
+- **5. Role-Track Framing (Notes for AI):**
+  - **Track A Pitch (e.g., EM):** Seeking out the best technology for the job.
+  - **Track B Pitch (e.g., Staff IC):** Building out a solution that works for the customer.
 #### Project: Web Based Content Management System
 - Issue: Client needed a solution for managing website content.
 - Solution: Using a third party java based HTML editor, I built a three-tiered content management system for organizing, editing and archiving content. This system was created using C#.NET and MS-SQL and was later ported to an Oracle version.
