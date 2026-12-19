@@ -1,6 +1,6 @@
 ---
 company: Mezmo
-role: Engineering Manager
+role: Engineering Manager III
 date: 2025-11
 competencies:
   - conflict resolution

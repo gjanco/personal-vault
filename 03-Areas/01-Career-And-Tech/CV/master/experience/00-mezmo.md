@@ -20,9 +20,10 @@ tags:
 - Led a team of 8 diverse engineers, with over 90% retention, through multiple high-impact projects.  Responsible for talent acquisition.  Regularly coached and mentored to support career growth and engagement.
 - Collaborated with product, design, solutions engineering, and others to deliver highly scalable  observability pipeline, log analysis, and AI solutions for our customers.
 
-### Raw Stories & Project Log (Do Not Export)
+### Project Log (do not export)
 
 #### Project: Migration to Mintlify
+- **Year:** 2026
 - **Track Tags:** #budget, #documentation, #IT
 - **1. Scope & Baseline:**
   - **Problem:** We had an antiquated documentation system (developerhub) that was hard to coordinate on. It used to tell system to coordinate rather than using GitHub.  Our main driver was what it rendered us with a bad AIO score. 
@@ -45,6 +46,7 @@ tags:
   - **Engineering Take:** Understanding the github and openAPI setup.
 
 #### Project: Data Profiler
+- **Year:** 2025
 - **Situation:** I was handed the data profiler project just before our conference season and found that while it worked correctly, it did not respond to realistic customer data in an understandable way.  It was meant to give users a tool to evaluate their logs and give them patterns in which they could then reduce that volume by introducing processors that would reduce this volume.  In a test of 5 different types of customer data, it only showed 2 of them well.
 - **Task:** My responsibility was to ensure the team built a solution that would profile a customer's data properly.
 - **Action:** I built one set of logs that mimicked infrastructure data: nginx, syslog, hdfs and another set that mimicked k8s logs. It was small snapshot of Mezmo's own logs, with proprietary content stripped.  This gave the engineers the data they needed to make necessary changes.
@@ -53,6 +55,7 @@ tags:
 - **Engineering Take**:  Used my knowledge of telemetry data to build out demo data; wire up a test scenario and prove the usefulness from a technical perspective.
 
 #### Project: Front Door Billing
+- **Year:** 2025
 - **Situation:** Mezmo was introducing self-service Pipeline billing and front-door pricing while migrating billing from Stripe to Orb. Existing ingress metrics could double-count shared sources and include data added during processing, while pricing and rollout priorities were changing.
 - **Task:** I helped coordinate engineering delivery across these connected efforts, align technical work with product and finance decisions, and contribute directly to metering and account-management changes.
 - **Action:** 
@@ -65,6 +68,7 @@ tags:
 - **Engineering Take**:  With my knowledge of Node.js, Postgres and kubernetes, built critical migration and jobs to manage these accounts and changes.
 
 #### Project: Pipeline Restoration
+- **Year:** 2024
 - **Situation:** Customers needed a more flexible way to retrieve archived logs. The existing Log Analysis restoration process could require restoring a full hour of data even when only a subset was relevant. Azure support was also a priority for 84.51.
 - **Task:** Help shape and deliver an archive-and-restore workflow that connected Log Analysis, Pipeline, and cloud storage, allowing customers to process archived data before restoring it.
 - **Action:**
@@ -76,6 +80,7 @@ tags:
 - **Engineering Take**:  Took the initiative to code a few different portions of the solution including an [S3 Restoration tool](https://github.com/mezmo/pipeline-restoration-s3)
 
 #### Project: SCIM
+- **Year:** 2023
 - **Situation:** Enterprise customers and prospects were asking for SCIM support so they could manage Mezmo users through their existing identity providers. It was an important capability for serving larger organizations and moving up-market. ⁠
 - **Task:** I was accountable for the SCIM support epic and helped guide a solution that would fit Mezmo’s enterprise account model, support automated user and group management, and be practical for customers to configure and validate. 
 - **Action**
@@ -85,6 +90,7 @@ tags:
 - **Result:** The SCIM epic is marked **Done**, and I recorded SCIM support among the 2024 wins. In final Azure testing, the tester confirmed that the documented provisioning flow worked and was satisfied with Sergey’s fix, which then moved through review. My contribution combined project direction, hands-on technical validation, and release coordination.
 
 #### Project: OpenTelemetry
+- **Year:** Throughout
 - **Situation:** OpenTelemetry (Otel) has grown as to become a standard in metrics, logs and trace collection.  Mezmo was not using this standard yet.
 - **Task:** I made it a point to learn Otel myself and lead Mezmo into Otel adoption.
 - **Action:** I stood up the otel-demo so we could learn more about it and implement tooling on Otel.  I also directed my team to add Otel import and export mechanisms.  I worked toward migrating customers onto Otel collector.

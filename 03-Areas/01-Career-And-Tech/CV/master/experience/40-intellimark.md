@@ -12,7 +12,7 @@ tags:
 ## Summary and Scope
 As an internal solutions developer – I established solutions for many internal company needs. Using many Microsoft technologies such as ASP, Active Directory, Digital Dashboard, Active X, .Net to create more streamlined business processes.
 
-### Projects
+### Project Log (do not export)
 #### QuoteBook
 - Issue: Purchasing department of IntelliMark required a replacement for their current MS-Excel based quote building files.
 - Solution: I developed an online, role-based system for creating and managing quotes. The data is stored in SQL-Server, where many stored procedures, triggers, and constraints are being used for efficiency. The middle tier is written in ASP.NET/VB.NET. The front-end is written in DHTM, using JavaScript heavily to avoid round trips to the server, while still giving the user the extended functionality available to them in the excel-based system. Creating the system in this way gives them more scalability, security, and administrative options then the previous solution.

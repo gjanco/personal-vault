@@ -19,7 +19,7 @@ Built custom web solutions for high profile clients in the Boston area.  Some cl
 - Pohly & Partners
 - State Street Bank
 
-### Projects
+### Project Log (do not export)
 
 #### Financial Calculator
 - Issue: Fidelity Investments was in need of a specialized web-based amortization calculator for a division of their company.

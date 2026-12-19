@@ -1,8 +1,11 @@
 ---
-company: Mezmo 
-role: Engineering Manager 
-date: 2025-11 
-competencies: [performance-management, coaching, retention] 
+company: Mezmo
+role: Engineering Manager III
+date: 2025-11
+competencies:
+  - performance-management
+  - coaching
+  - retention
 anonymized_subject: Senior Backend Engineer (Engineer A)
 ---
 ### Coaching an Engineer Through Missed Delivery Commitments

@@ -21,7 +21,6 @@ tags:
   - HTML
 company_context: An eDiscovery and legal review tool built to speed up document review with AI-assisted workflows and pre-built models.  $175M annual revenue. 400 employees
 ---
-
 ## Engineering Manager II (April 2014 - Oct 2021)
 ### Summary and Scope
 - Recognized leader in the development organization. Managed my team and consistently gave accurate projections of work. Delivered on my commitments.
@@ -44,8 +43,9 @@ company_context: An eDiscovery and legal review tool built to speed up document 
 ### Summary and Scope
 As a consultant for FTI, much of my work has been to create solutions for FTI’s main product, Ringtail – a litigation lifecycle solution. Most of these solutions are created in C# [ASP.NET](http://asp.net/). My job was creating custom solutions to dovetail the main application, and in some cases integrating these solutions with the main application.
 
-### Raw Stories & Project Log (Do Not Export)
+### Project Log (do not export)
 #### Project: Scalable Ingestion
+- **Year:** 2019-2021
 - **Track Tags:** #Java, #AWS, #Linux, #scalable, #architecture-tradeoffs
 - **1. Scope & Baseline:**
   - **Problem:** Long-running jobs ran on static Windows servers. The largest of these was ingesting documents into Ringtail, causing a capacity mismatch: either not enough capacity for large jobs or idle unused capacity.
@@ -71,6 +71,7 @@ As a consultant for FTI, much of my work has been to create solutions for FTI’
   - Any friction navigated (SysAdmins, IAM/security, cost guardrails, instance cleanup/retry handling) and approximate AWS cost savings % or wait-time reduction.
 
 #### Project: Golang S3 Uploader
+- **Year:** 2020
 - **Track Tags:** #Golang, #AWS, #S3, #build-vs-buy, #cost-reduction
 - **1. Scope & Baseline:**
   - **Problem:** Ringtail used S3 as a staging area for large files it intended to ingest. We relied on Aspera (incurring ongoing licensing costs), while browser-based uploads were too slow and unreliable for multi-hundred-gigabyte files.

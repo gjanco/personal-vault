@@ -10,7 +10,7 @@ tags:
 ## Summary and Scope
 I was recruited to program many C# [ASP.NET](http://asp.net/) sites for customers of CIBER. I programmed a majority of sites for CIBER Pittsburgh’s main customer: GSK. I played a key role in developing an enterprise level multi-tiered marketing campaign manager. I developed a custom CMS package for several clients ported both to MS-SQL and Oracle. I developed HTML emails and email blasts using several different HTML E-marketing systems.
 
-### Projects
+### Project Log (do not export)
 
 #### BrainCake
 - Issue: Girls Math and Science Partnership of Pittsburgh wanted to create a website where teenage girls could log in and interact with other teenage girls to promote math and science.
