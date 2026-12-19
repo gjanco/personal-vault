@@ -63,3 +63,5 @@ Review of the master resume in [CV/master](CV/master) against two target tracks:
   - [10-nuix.md](CV/master/experience/10-nuix.md): `$175 annual revenue` → `$175M` (verify exact figure); `Saas` → `SaaS`; `on-premesis` → `on-premises`.
   - [00-mezmo.md](CV/master/experience/00-mezmo.md): `wholistic` → `holistic`; `It's was` → `It was`.
 - [x] **Export rule for pre-2006 roles:** Keep 1997–2006 files ([20-ciber.md](CV/master/experience/20-ciber.md) through [70-de-supernet.md](CV/master/experience/70-de-supernet.md)) in the master archive, but compress or omit pre-2006 roles on exported resumes to keep the narrative focused on modern leadership and systems work.
+- [ ] Tighten up structure 
+- [ ] try Gemini studio 
