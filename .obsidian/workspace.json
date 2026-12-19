@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03-Areas/01-Career-And-Tech/CV/master/skills.md",
+                "file": "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "skills"
+              "title": "10-nuix"
             }
           }
         ],
@@ -217,10 +217,10 @@
   },
   "active": "2cf6b020ecd61fa8",
   "lastOpenFiles": [
-    "03-Areas/01-Career-And-Tech/CV/master/projects.md",
-    "03-Areas/01-Career-And-Tech/CV/master/skills.md",
-    "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
     "03-Areas/01-Career-And-Tech/Gemini-Next-Steps.md",
+    "03-Areas/01-Career-And-Tech/CV/master/skills.md",
+    "03-Areas/01-Career-And-Tech/CV/master/projects.md",
+    "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/50-big-pixel.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/40-intellimark.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/00-mezmo.md",
