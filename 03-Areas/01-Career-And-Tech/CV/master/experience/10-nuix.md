@@ -28,7 +28,6 @@ company_context: An eDiscovery and legal review tool built to speed up document 
 - Built and scaled distributed services teams from 2 to 12 engineers; served as primary hiring decision-maker, personally hiring and ramping ~12 engineers using self-authored onboarding guides while retaining high performers.
 - Repeatedly operated as a team incubator, grooming senior engineers through delegated ownership and spinning off ~4 new teams over 7.5 years to expand parallel engineering capacity.
 - Led elastic scaling of SaaS document ingestion (multi-TB jobs) from static Windows workers to on-demand AWS Lambda + EC2 orchestration compatible with the existing distributed processing system, increasing ingestion throughput 7x while reducing static infrastructure footprint.
-- Architected and remained hands-on delivering a cross-platform, resumable Go (Golang) S3 uploader to replace Aspera—eliminating third-party licensing costs while enabling up to 500 GB uploads 5x faster than browser-based transfers.
 
 
 ## Senior Software Engineer II (April 2011 - April 2014)
@@ -92,9 +91,6 @@ As a consultant for FTI, much of my work has been to create solutions for FTI’
   - Annual Aspera licensing cost saved (if remembered) and rough adoption/support-ticket drop.
   - Technical details for Staff IC interviews (S3 multipart chunk sizing, concurrency, retry/backoff, checksum verification, auth/presigned URLs).
   - Split between your hands-on Go code vs. what the team implemented and maintained.
-#### Project: Web Based Content Management System
-- Issue: Client needed a solution for managing website content.
-- Solution: Using a third party java based HTML editor, I built a three-tiered content management system for organizing, editing and archiving content. This system was created using C#.NET and MS-SQL and was later ported to an Oracle version.
 
 
 
