@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "fce1939a948c6526",
+        "id": "c4190acb837bd2db",
         "type": "tabs",
         "children": [
           {
-            "id": "2cf6b020ecd61fa8",
+            "id": "c78b0699018d4a32",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
-              "state": {
-                "aFile": "03-Areas/01-Career-And-Tech/Tools and Tips.md",
-                "bFile": "03-Areas/01-Career-And-Tech/Tools and Tips.md",
-                "aRef": ""
-              },
-              "icon": "diff",
-              "title": "Diff: Tools and Tips  (Working Tree)"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -200,7 +196,7 @@
       "obsidian-bible-reference:Bible Verse Lookup": false
     }
   },
-  "active": "2cf6b020ecd61fa8",
+  "active": "a062c8ea79ed66c9",
   "lastOpenFiles": [
     "03-Areas/01-Career-And-Tech/Gemini-Next-Steps.md",
     "03-Areas/01-Career-And-Tech/LinkedIn-Profile-Recommendations.md",
