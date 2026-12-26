@@ -11,10 +11,14 @@
             "id": "c78b0699018d4a32",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "03-Areas/01-Career-And-Tech/remote-em-jobs-225k-plus.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "remote-em-jobs-225k-plus"
             }
           }
         ]
@@ -196,10 +200,11 @@
       "obsidian-bible-reference:Bible Verse Lookup": false
     }
   },
-  "active": "a062c8ea79ed66c9",
+  "active": "c78b0699018d4a32",
   "lastOpenFiles": [
-    "03-Areas/01-Career-And-Tech/Gemini-Next-Steps.md",
     "03-Areas/01-Career-And-Tech/LinkedIn-Profile-Recommendations.md",
+    "03-Areas/01-Career-And-Tech/remote-em-jobs-225k-plus.md",
+    "03-Areas/01-Career-And-Tech/Gemini-Next-Steps.md",
     "03-Areas/01-Career-And-Tech/Tools and Tips.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/00-mezmo.md",
     "03-Areas/01-Career-And-Tech/CV/master/experience/10-nuix.md",
@@ -224,7 +229,6 @@
     "99-Meta/TestNode.md",
     "99-Meta/templates/Coaching-Template.md",
     "03-Areas/01-Career-And-Tech/CV/master/stories",
-    "03-Areas/03-Faith-And-Personal/Joy.md",
     "99-Meta/templates",
     "98-Archive",
     "03-Areas/05-Spirit",
