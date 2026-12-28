@@ -15,7 +15,10 @@
               "state": {
                 "file": "03-Areas/01-Career-And-Tech/remote-em-jobs-225k-plus.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "remote-em-jobs-225k-plus"
